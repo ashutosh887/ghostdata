@@ -139,7 +139,7 @@ Full entries, each with cause, fix and before-and-after numbers, are in `docs/FA
 - F-003. Unknown state passed as compliant. Effect: 6 cases with uncited COMPLETE steps down to 2 (case_39, a connector console, and case_55, a restore console). Their state is printed on screen, which is what the vision step in phase 5 reads.
 - F-004. A queue-order rule that the data does not support. Effect: dev exact 15/22 to 14/22, step F1 0.966 to 0.958, false COMPLETE still 0. A rule that is right by luck on two dev cases would be wrong about half the time on the hidden ones, and I could not defend it.
 - F-005. Corrections and hypotheticals read as deletion. Effect: tuned probes 21/23 to 23/23; 12 held-out probes written after the fix and run once, 12/12 (keywords alone 9/12). Dev unchanged (status 22/22, step F1 0.958) and 0 of 518 test rows changed.
-- F-006. The evaluation report said "not run" for the custom cases. Effect: report back to 6/6 exact. Found by the end-to-end checklist in the session notes.
+- F-006. The evaluation report said "not run" for the custom cases. Effect: report back to 6/6 exact. Found by an end-to-end check.
 - F-007. One unknown email stopped the whole run. Effect: none of the 518 answers changed. An adversarial file with one unknown email now yields its row and a warning instead of no file.
 - F-008. Most investigations ran out of rounds. Effect: 64 to 119 of 121 investigations reach a conclusion, 0 hit the round limit, and 0 of 518 answers changed.
 - F-009. A same-time tie could keep the state and drop its proof. Effect: none of the 518 answers changed; offline replay is byte-identical and the validator still reports 0 errors and 0 warnings.

@@ -42,7 +42,7 @@ Each entry: wrong behaviour, root cause, fix, and the measured effect.
 - Wrong: after F-005 changed the intent prompt, `report.py --offline` wrote "Result: not run exact" for the custom cases and dropped their run output, and that report was committed.
 - Cause: the custom-case texts had no cached intent answer under the new prompt, so `custom.py --offline` stopped, and `report.py` ran it without checking the exit code, so the failure became a sentence in the report.
 - Fix: run the custom cases live once to record their answers, and run every scorer in `report.py` with `check=True`, so a failed scorer stops the report.
-- Effect: report back to 6/6 exact. Found by the end-to-end checklist in the session notes.
+- Effect: report back to 6/6 exact. Found by an end-to-end check.
 
 ## F-007. One unknown email stopped the whole run
 
